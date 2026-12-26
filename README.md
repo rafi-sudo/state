@@ -1,6 +1,6 @@
 # [📈 Live Status](https://rafi-sudo.github.io/state): <!--live status--> **🟧 Partial outage**
 
-This repository contains the open-source uptime monitor and status page for [Rafi Rasyadi](https://web.ganisrafi.my.id), powered by [Upptime](https://github.com/upptime/upptime).
+Open-source uptime monitor and status page for [Rafi Rasyadi](https://web.ganisrafi.my.id), powered by [Upptime](https://github.com/upptime/upptime).
 
 [![Uptime CI](https://github.com/rafi-sudo/state/workflows/Uptime%20CI/badge.svg)](https://github.com/rafi-sudo/state/actions/workflows/uptime.yml)
 [![Response Time CI](https://github.com/rafi-sudo/state/workflows/Response%20Time%20CI/badge.svg)](https://github.com/rafi-sudo/state/actions/workflows/response-time.yml)
