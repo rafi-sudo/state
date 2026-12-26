@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 875,
-    "timeDay": 875,
-    "timeWeek": 875,
-    "timeMonth": 875,
-    "timeYear": 875,
+    "time": 917,
+    "timeDay": 917,
+    "timeWeek": 917,
+    "timeMonth": 917,
+    "timeYear": 917,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 145,
-    "timeDay": 145,
-    "timeWeek": 145,
-    "timeMonth": 145,
-    "timeYear": 145,
+    "time": 203,
+    "timeDay": 203,
+    "timeWeek": 203,
+    "timeMonth": 203,
+    "timeYear": 203,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 400,
-    "timeDay": 400,
-    "timeWeek": 400,
-    "timeMonth": 400,
-    "timeYear": 400,
+    "time": 304,
+    "timeDay": 304,
+    "timeWeek": 304,
+    "timeMonth": 304,
+    "timeYear": 304,
     "dailyMinutesDown": {}
   },
   {
@@ -59,18 +59,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/sandbox-backend.ganisrafi.my.id.ico",
     "slug": "sanbox-enviroment",
     "status": "down",
-    "uptime": "31.42%",
-    "uptimeDay": "31.42%",
-    "uptimeWeek": "31.42%",
-    "uptimeMonth": "31.42%",
-    "uptimeYear": "31.42%",
-    "time": 31,
-    "timeDay": 31,
-    "timeWeek": 31,
-    "timeMonth": 31,
-    "timeYear": 31,
+    "uptime": "6.26%",
+    "uptimeDay": "6.26%",
+    "uptimeWeek": "6.26%",
+    "uptimeMonth": "6.26%",
+    "uptimeYear": "6.26%",
+    "time": 32,
+    "timeDay": 32,
+    "timeWeek": 32,
+    "timeMonth": 32,
+    "timeYear": 32,
     "dailyMinutesDown": {
-      "2026-12-26": 0
+      "2026-12-26": 3
     }
   },
   {
@@ -84,11 +84,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 523,
-    "timeDay": 523,
-    "timeWeek": 523,
-    "timeMonth": 523,
-    "timeYear": 523,
+    "time": 433,
+    "timeDay": 433,
+    "timeWeek": 433,
+    "timeMonth": 433,
+    "timeYear": 433,
     "dailyMinutesDown": {}
   },
   {
@@ -97,18 +97,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/contohdulu.diskon.cloud.ico",
     "slug": "staging",
     "status": "down",
-    "uptime": "54.87%",
-    "uptimeDay": "54.87%",
-    "uptimeWeek": "54.87%",
-    "uptimeMonth": "54.87%",
-    "uptimeYear": "54.87%",
+    "uptime": "7.63%",
+    "uptimeDay": "7.63%",
+    "uptimeWeek": "7.63%",
+    "uptimeMonth": "7.63%",
+    "uptimeYear": "7.63%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 0
+      "2026-12-26": 3
     }
   }
 ]
